@@ -1,0 +1,1 @@
+{"description":"One-line office-life joke for the Make the AI Judge Laugh bounty: the office printer only jams on urgent documents.","license":"MIT","main":"main.ts","name":"make-the-ai-judge-laugh","scripts":{"start":"node main.ts"},"type":"module","version":"1.0.0"}
